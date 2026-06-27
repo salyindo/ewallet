@@ -24,4 +24,10 @@ function traiterChoix($choix) {
     echo "Option $choix sélectionnée\n";
 }
 
+
+
+
+trouverWalletParTelephone($telephone);
+ajouterWallet($telephone, $nom, $solde, $code);
+creerWallet($telephone, $nom, $solde, $code);
 ?>
